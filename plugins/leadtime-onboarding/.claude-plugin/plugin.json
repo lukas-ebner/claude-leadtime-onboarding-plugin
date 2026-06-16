@@ -1,0 +1,19 @@
+{
+  "name": "leadtime-onboarding",
+  "displayName": "Leadtime Onboarding & Coach",
+  "version": "0.1.0",
+  "description": "Set up a fresh Leadtime workspace step by step (leadtime-setup) and get on-demand help with any part of Leadtime (leadtime-coach). Bundles the base Leadtime skills (general usage + Public API).",
+  "author": {
+    "name": "Lukas Ebner",
+    "email": "sales@leadtime.app",
+    "url": "https://leadtime.app"
+  },
+  "homepage": "https://leadtime.app",
+  "repository": "https://github.com/lukas-ebner/claude-leadtime-onboarding-plugin",
+  "license": "MIT",
+  "keywords": ["leadtime", "onboarding", "setup", "coach", "mcp", "public-api", "erp"],
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "mcpServers": "./.mcp.json",
+  "defaultEnabled": true
+}

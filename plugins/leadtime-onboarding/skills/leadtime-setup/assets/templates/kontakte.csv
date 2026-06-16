@@ -1,0 +1,2 @@
+Organisation;Organisationstyp;Anrede;Vorname;Nachname;E-Mail;Position;Telefon;Strasse;Hausnummer;PLZ;Ort;Land;Login;Rolle
+Muster GmbH (Beispielzeile vor Import löschen);Customer;Herr;Max;Mustermann;max@muster.de;Geschäftsführer;+49 30 1234567;Musterstraße;1;10115;Berlin;DE;ja;Guest

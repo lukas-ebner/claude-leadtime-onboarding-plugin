@@ -1,0 +1,4 @@
+.DS_Store
+tmp-logo/
+node_modules/
+*.log

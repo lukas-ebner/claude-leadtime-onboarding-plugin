@@ -1,0 +1,2 @@
+Vorname;Nachname;E-Mail;Rolle;Position;Anrede;Titel;Telefon;Strasse;Hausnummer;PLZ;Ort;Land;Geburtsdatum;Beschaeftigungsart;Eintrittsdatum;Steuerklasse;Login;Teams;Wochenstunden;Arbeitstage;Monatsbruttogehalt;Gehalt_gueltig_ab;Jahresurlaub_Tage;Resturlaub_aktuell;Uebertrag_Vorjahr
+Max (Beispielzeile vor Import löschen);Mustermann;max@deine-firma.de;Mitarbeiter;Projektleiter;Herr;;+49 170 1234567;Musterstraße;12;10115;Berlin;DE;1990-05-01;FullTime;2024-01-15;1;ja;Projekt-Team;40;Mo-Fr;4500;2024-01-15;30;18;0

@@ -1,0 +1,22 @@
+{
+  "name": "leadtime-onboarding",
+  "description": "Leadtime onboarding & coaching plugin for Claude — set up a workspace and get ongoing help.",
+  "version": "0.1.0",
+  "owner": {
+    "name": "Lukas Ebner",
+    "email": "sales@leadtime.app"
+  },
+  "plugins": [
+    {
+      "name": "leadtime-onboarding",
+      "displayName": "Leadtime Onboarding & Coach",
+      "description": "Guided setup of a fresh Leadtime workspace plus on-demand help. Bundles the base Leadtime skills (general usage + Public API) and adds leadtime-setup and leadtime-coach.",
+      "version": "0.1.0",
+      "source": "./plugins/leadtime-onboarding",
+      "category": "Productivity",
+      "tags": ["leadtime", "onboarding", "setup", "coach", "mcp", "erp"],
+      "strict": true,
+      "defaultEnabled": true
+    }
+  ]
+}
